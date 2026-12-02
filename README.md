@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi there, I'm Gobonga
 
-<!--
-**gobonga-ntlahla/gobonga-ntlahla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Higher Certificate in ICT (Completed)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Diploma in ICT: Application Development @ CPUT
+
+Aspiring Software Developer based in Cape Town, South Africa
+
+### What I'm Learning
+
+
+- HTML, CSS & Javascript
+
+- Python
+
+- Application Development
+
+- Multimedia
+
+- Computer Networks Fundamentals
+
+
+### My Goal
+
+To become a Software Developer and build apps that solve real problems in South Africa.
+
+Let's connect and build together!
